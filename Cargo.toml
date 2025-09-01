@@ -1,0 +1,16 @@
+[package]
+name = "commitments"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "commitments"
+crate-type = ["cdylib"]
+
+[dependencies]
+ciborium = "0.2.2"
+crypto-bigint = { version = "0.6.1", features = ["serde"]}
+getrandom = { version = "0.2.16", features = ["js"]}
+serde = { version = "1.0.219", features = ["derive"] }
+sha2 = "0.10.9"
+wasm-minimal-protocol = { git  ="https://github.com/astrale-sharp/wasm-minimal-protocol.git"}
